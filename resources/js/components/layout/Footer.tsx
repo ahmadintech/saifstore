@@ -1,0 +1,217 @@
+import {
+  ArrowRight,
+  Globe,
+  Code,
+  Heart,
+  Camera,
+  Mail,
+  MapPin,
+  Phone,
+  MessageCircle,
+} from "lucide-react";
+import { Link, usePage } from "@inertiajs/react";
+import { useState } from "react";
+import { Button } from "../ui/button";
+import { Input } from "../ui/input";
+import { Separator } from "../ui/separator";
+
+export default function Footer() {
+  const { globalSettings } = usePage<any>().props;
+  const [email, setEmail] = useState("");
+
+  const handleNewsletterSubmit = (e: React.FormEvent) => {
+    e.preventDefault();
+    if (email) {
+      console.log("Newsletter subscription:", email);
+      setEmail("");
+    }
+  };
+
+  const footerSections = [
+    {
+      title: "Shop",
+      links: [
+        { href: "/shop", label: "All Products" },
+        { href: "/shop?category=sneakers", label: "Sneakers" },
+        { href: "/shop?filter=sale", label: "Sale" },
+        { href: "/shop?filter=recommended", label: "Recommended" },
+      ],
+    },
+    {
+      title: "Customer Care",
+      links: [
+        { href: "/contact", label: "Contact Us" },
+        { href: "/faq", label: "FAQ & Help" },
+        { href: "/track-order", label: "Track Order" },
+        { href: "/returns", label: "Returns & Exchanges" },
+      ],
+    },
+    {
+      title: "Company",
+      links: [
+        { href: "/about", label: "About Us" },
+        { href: "/contact", label: "Careers" },
+        { href: "/", label: "Blog" },
+        { href: "/", label: "Press" },
+      ],
+    },
+    {
+      title: "Legal",
+      links: [
+        { href: "/privacy", label: "Privacy Policy" },
+        { href: "/terms", label: "Terms of Service" },
+        { href: "/returns", label: "Refund Policy" },
+        { href: "/", label: "Cookie Policy" },
+      ],
+    },
+  ];
+
+  const socialLinks = [
+    { href: globalSettings?.social_facebook || "#", icon: MessageCircle, label: "Facebook" },
+    { href: globalSettings?.social_twitter || "#", icon: Globe, label: "Twitter" },
+    { href: globalSettings?.social_instagram || "#", icon: Camera, label: "Instagram" },
+    { href: globalSettings?.social_github || "#", icon: Code, label: "GitHub" },
+  ].filter(link => link.href && link.href !== "#");
+
+  return (
+    <footer className="bg-background border-t border-border">
+      <div className="container mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="py-12 border-b border-border">
+          <div className="max-w-2xl mx-auto text-center">
+            <h3 className="text-2xl font-bold text-foreground mb-4">
+              Stay in the loop
+            </h3>
+            <p className="text-muted-foreground mb-6">
+              Subscribe to our newsletter for exclusive offers, new arrivals,
+              and style inspiration.
+            </p>
+            <form
+              onSubmit={handleNewsletterSubmit}
+              className="flex max-w-md mx-auto gap-2"
+            >
+              <Input
+                type="email"
+                placeholder="Enter your email"
+                value={email}
+                onChange={(e) => setEmail(e.target.value)}
+                className="flex-1 h-12 sm:h-14 text-base px-4 sm:px-6 rounded-lg"
+                required
+              />
+              <Button
+                type="submit"
+                className="h-12 sm:h-14 px-6 sm:px-8 rounded-lg bg-primary text-primary-foreground hover:bg-primary/90"
+              >
+                <ArrowRight className="h-4 w-4" />
+                <span className="sr-only">Subscribe</span>
+              </Button>
+            </form>
+          </div>
+        </div>
+
+        <div className="py-12">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-6 gap-8">
+            <div className="lg:col-span-2">
+              <Link
+                className="text-2xl font-extrabold tracking-tight text-gray-900 hover:text-gray-700 transition-colors"
+                href="/"
+                aria-label="Saif Store Home"
+              >
+                SAIF<span className="text-primary font-extrabold">STORE</span>
+              </Link>
+              <p className="text-base text-muted-foreground mb-6 max-w-sm whitespace-pre-wrap">
+                {globalSettings?.footer_about || "Discover unique products that inspire your lifestyle. Quality craftsmanship meets modern design."}
+              </p>
+
+              <div className="space-y-4">
+                <div className="flex items-center gap-3 text-base text-muted-foreground">
+                  <MapPin className="h-5 w-5 text-primary shrink-0" />
+                  <span>{globalSettings?.footer_address || "123 Fashion Street, Style City, SC 12345"}</span>
+                </div>
+                <div className="flex items-center gap-3 text-base text-muted-foreground">
+                  <Phone className="h-5 w-5 text-primary shrink-0" />
+                  <span>{globalSettings?.footer_phone || "+1 (555) 123-4567"}</span>
+                </div>
+                <div className="flex items-center gap-3 text-base text-muted-foreground">
+                  <Mail className="h-5 w-5 text-primary shrink-0" />
+                  <span>{globalSettings?.footer_email || "hello@saifstore.com"}</span>
+                </div>
+              </div>
+
+              <div className="flex gap-4 mt-8">
+                {socialLinks.map(({ href, icon: Icon, label }) => (
+                  <Button
+                    key={label}
+                    variant="ghost"
+                    size="icon"
+                    asChild
+                    className="h-12 w-12 rounded-full bg-muted hover:bg-primary hover:text-primary-foreground transition-colors"
+                  >
+                    <Link href={href} aria-label={label}>
+                      <Icon className="h-6 w-6" />
+                    </Link>
+                  </Button>
+                ))}
+              </div>
+            </div>
+
+            {footerSections.map((section, index) => (
+              <div
+                key={section.title}
+                className={`${index >= 2 ? "lg:col-span-1" : ""}`}
+              >
+                <h4 className="text-base font-bold text-foreground mb-5 uppercase tracking-wider">
+                  {section.title}
+                </h4>
+                <ul className="space-y-4">
+                  {section.links.map((link) => (
+                    <li key={link.label}>
+                      <Link
+                        href={link.href}
+                        className="text-base text-muted-foreground hover:text-foreground transition-colors inline-block"
+                      >
+                        {link.label}
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            ))}
+          </div>
+        </div>
+
+        <Separator className="my-8" />
+
+        <div className="py-6 flex flex-col md:flex-row justify-between items-center gap-4">
+          <div>
+            <div className="flex items-center gap-2 text-sm text-muted-foreground">
+              <span>{globalSettings?.footer_copyright || "© 2025 Saif Store. Made with All Rights Reserved."}</span>
+              <br />
+            </div>
+            <p className="text-sm text-muted-foreground">{globalSettings?.footer_powered_by || "Powered by ahmadintech"}</p>
+          </div>
+
+          <div className="flex items-center gap-6 text-sm">
+            <Link
+              href="/privacy"
+              className="text-muted-foreground hover:text-foreground transition-colors"
+            >
+              Privacy
+            </Link>
+            <Link
+              href="/terms"
+              className="text-muted-foreground hover:text-foreground transition-colors"
+            >
+              Terms
+            </Link>
+            <Link
+              href="/cookies"
+              className="text-muted-foreground hover:text-foreground transition-colors"
+            >
+              Cookies
+            </Link>
+          </div>
+        </div>
+      </div>
+    </footer>
+  );
+}
