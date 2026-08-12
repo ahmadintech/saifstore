@@ -61,11 +61,18 @@ export default function Header() {
         <div className="flex items-center justify-between">
           <div className="flex items-center space-x-8 lg:space-x-12">
             <Link
-              className="text-2xl font-extrabold tracking-tight text-gray-900 hover:text-gray-700 transition-colors"
+              className="flex items-center gap-3 hover:opacity-90 transition-opacity"
               href="/"
-              aria-label="Saif Store Home"
+              aria-label="Alhakeem Book Store Home"
             >
-              SAIF<span className="text-primary font-extrabold">STORE</span>
+              <img
+                src="/images/logo-icon.png"
+                alt="Alhakeem Bookstore Logo"
+                className="h-11 sm:h-13 w-auto object-contain rounded-lg"
+              />
+              <span className="text-xl sm:text-2xl font-black tracking-tight text-gray-900">
+                ALHAKEEM<span className="text-primary font-black">BOOKS</span>
+              </span>
             </Link>
 
             <nav
@@ -94,7 +101,7 @@ export default function Header() {
             <form className="relative w-full">
               <input
                 type="search"
-                placeholder="Search products..."
+                placeholder="Search books, stationery..."
                 value={searchQuery}
                 onChange={(e) => setSearchQuery(e.target.value)}
                 className="w-full pl-10 pr-4 py-2 text-sm border border-gray-300 rounded-full focus:outline-none focus:ring-2 focus:ring-gray-900 focus:border-transparent transition-all"
@@ -160,7 +167,7 @@ export default function Header() {
             <div className="hidden sm:flex items-center space-x-2">
               {user ? (
                 <>
-                  <Link href="/dashboard">
+                  <Link href="/admin">
                     <Button variant="ghost" size="sm" className="text-sm">
                       Dashboard
                     </Button>

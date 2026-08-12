@@ -39,7 +39,7 @@ export default function TrackOrderPage() {
                 type="text"
                 value={trackingNumber}
                 onChange={(e) => setTrackingNumber(e.target.value)}
-                placeholder="Enter Tracking Number (e.g., SAIF-12345)"
+                placeholder="Enter Tracking Number (e.g., ALHK-12345)"
                 className="w-full pl-11 pr-4 py-4 rounded-xl border border-gray-300 focus:ring-2 focus:ring-primary focus:border-transparent outline-none text-base"
                 required
               />

@@ -14,11 +14,11 @@ export default function ProductsPage() {
   }, [openAction]);
 
   const products = [
-    { id: "PRD-001", name: "Premium Leather Sneakers", category: "Footwear", price: "₦129.99", stock: 145, status: "In Stock" },
-    { id: "PRD-002", name: "Classic Cotton T-Shirt", category: "Apparel", price: "₦29.99", stock: 12, status: "Low Stock" },
-    { id: "PRD-003", name: "Minimalist Watch", category: "Accessories", price: "₦199.00", stock: 0, status: "Out of Stock" },
-    { id: "PRD-004", name: "Denim Jacket", category: "Apparel", price: "₦89.50", stock: 56, status: "In Stock" },
-    { id: "PRD-005", name: "Running Shoes", category: "Footwear", price: "₦149.00", stock: 200, status: "In Stock" },
+    { id: "PRD-001", name: "Things Fall Apart", category: "Fiction & Literature", price: "₦4,500.00", stock: 145, status: "In Stock" },
+    { id: "PRD-002", name: "A5 Hardcover Notebook", category: "Stationery & School Supplies", price: "₦6,000.00", stock: 12, status: "Low Stock" },
+    { id: "PRD-003", name: "Riyad as-Salihin", category: "Islamic Books", price: "₦8,500.00", stock: 0, status: "Out of Stock" },
+    { id: "PRD-004", name: "The 7 Habits of Highly Effective People", category: "Non-Fiction", price: "₦9,000.00", stock: 56, status: "In Stock" },
+    { id: "PRD-005", name: "Faber-Castell Fine Liner Pen Set", category: "Stationery & School Supplies", price: "₦3,500.00", stock: 200, status: "In Stock" },
   ];
 
   const getStatusBadge = (status: string) => {

@@ -33,7 +33,7 @@ class OrderConfirmationMail extends Mailable
     public function envelope(): Envelope
     {
         return new Envelope(
-            subject: 'Your Order Confirmation - SaifStore',
+            subject: 'Your Order Confirmation - Alhakeem Book Store',
         );
     }
 

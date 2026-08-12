@@ -6,27 +6,27 @@ import { Button } from "../ui/button";
 const carouselItems = [
   {
     id: 1,
-    title: "Summer Collection 2026",
-    description: "Discover our new arrivals with up to 40% off.",
+    title: "New Releases 2026",
+    description: "Discover the latest fiction and non-fiction titles with up to 40% off.",
     image:
-      "https://images.unsplash.com/photo-1549298916-b41d501d3772?q=80&w=2024&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1512820790803-83ca734da794?q=80&w=2024&auto=format&fit=crop",
     link: "/shop",
   },
   {
     id: 2,
-    title: "Urban Streetwear",
-    description: "Step into style with our exclusive urban collection.",
+    title: "Back to School Essentials",
+    description: "Everything you need for the new term — notebooks, pens & more.",
     image:
-      "https://images.unsplash.com/photo-1552346154-21d32810baa3?q=80&w=2070&auto=format&fit=crop",
-    link: "/shop?category=lifestyle",
+      "https://images.unsplash.com/photo-1568205612837-017257d2310a?q=80&w=2070&auto=format&fit=crop",
+    link: "/shop?category=stationery",
   },
   {
     id: 3,
-    title: "Premium Running Shoes",
-    description: "Experience comfort and performance like never before.",
+    title: "Islamic Books Collection",
+    description: "Explore our curated selection of Islamic literature and knowledge.",
     image:
-      "https://images.unsplash.com/photo-1608231387042-66d1773070a5?q=80&w=2074&auto=format&fit=crop",
-    link: "/shop?category=running",
+      "https://images.unsplash.com/photo-1609599006353-e629aaabfeae?q=80&w=2074&auto=format&fit=crop",
+    link: "/shop?category=islamic-books",
   },
 ];
 
@@ -43,11 +43,11 @@ export default function Hero({ banners = [] }: { banners?: any[] }) {
     link: "/shop",
   })) : carouselItems;
 
-  const topBannerImg = sideTopBanner ? sideTopBanner.image_url : "https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?q=80&w=1974&auto=format&fit=crop";
-  const topBannerTitle = sideTopBanner ? sideTopBanner.title : "Classic Sneakers";
+  const topBannerImg = sideTopBanner ? sideTopBanner.image_url : "https://images.unsplash.com/photo-1544947950-fa07a98d237f?q=80&w=1974&auto=format&fit=crop";
+  const topBannerTitle = sideTopBanner ? sideTopBanner.title : "Bestselling Books";
 
-  const bottomBannerImg = sideBottomBanner ? sideBottomBanner.image_url : "https://images.unsplash.com/photo-1542291026-7eec264c27ff?q=80&w=2070&auto=format&fit=crop";
-  const bottomBannerTitle = sideBottomBanner ? sideBottomBanner.title : "Up to 50% Off";
+  const bottomBannerImg = sideBottomBanner ? sideBottomBanner.image_url : "https://images.unsplash.com/photo-1507842217343-583bb7270b66?q=80&w=2070&auto=format&fit=crop";
+  const bottomBannerTitle = sideBottomBanner ? sideBottomBanner.title : "Reading Accessories";
 
   const [currentSlide, setCurrentSlide] = useState(0);
 

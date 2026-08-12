@@ -65,9 +65,9 @@ export default function AnalyticsPage() {
           </div>
           <div className="space-y-6">
             {[
-              { name: "Premium Leather Sneakers", sales: "1,245 sold", revenue: "₦161,837" },
-              { name: "Classic Cotton T-Shirt", sales: "980 sold", revenue: "₦29,390" },
-              { name: "Minimalist Watch", sales: "450 sold", revenue: "₦89,550" },
+              { name: "Things Fall Apart", sales: "1,245 sold", revenue: "₦5,602,500" },
+              { name: "A5 Hardcover Notebook", sales: "980 sold", revenue: "₦5,880,000" },
+              { name: "Riyad as-Salihin", sales: "450 sold", revenue: "₦3,825,000" },
             ].map((item, idx) => (
               <div key={idx} className="flex justify-between items-center">
                 <div className="flex items-center gap-3">

@@ -121,7 +121,7 @@ export default function DashboardHome({ isAdmin, stats, recentSales = [], topPro
                 <h3 className="font-bold text-lg text-gray-900 mb-4 flex items-center gap-2"><Bell className="w-5 h-5 text-primary" /> Notifications</h3>
                 <div className="space-y-4">
                   <div className="p-3 bg-blue-50 border-l-4 border-blue-500 rounded-r-lg">
-                    <p className="text-sm font-medium text-gray-900">Welcome to SaifStore!</p>
+                    <p className="text-sm font-medium text-gray-900">Welcome to Alhakeem Book Store!</p>
                     <p className="text-xs text-gray-500 mt-1">Your account has been securely created.</p>
                   </div>
                   {stats?.pendingOrders > 0 && (

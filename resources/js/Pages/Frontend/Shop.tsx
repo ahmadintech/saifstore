@@ -22,11 +22,11 @@ function ShopContent({ products = [], banners = [] }: { products?: any[], banner
   const shopAsideBanner = banners.find(b => b.position === 'Shop Aside') || banners.find(b => b.position === 'Hero Side Top');
   const shopFullBanner = banners.find(b => b.position === 'Shop Full') || banners.find(b => b.position === 'Mid Section Full') || banners.find(b => b.position === 'Hero Main');
 
-  const asideImg = shopAsideBanner ? shopAsideBanner.image_url : "https://images.unsplash.com/photo-1556906781-9a412961c28c?q=80&w=600&auto=format&fit=crop";
-  const asideTitle = shopAsideBanner ? shopAsideBanner.title : "Summer Sale";
+  const asideImg = shopAsideBanner ? shopAsideBanner.image_url : "https://images.unsplash.com/photo-1531346878377-a5be20888e57?q=80&w=600&auto=format&fit=crop";
+  const asideTitle = shopAsideBanner ? shopAsideBanner.title : "Stationery Sale";
 
-  const fullImg = shopFullBanner ? shopFullBanner.image_url : "https://images.unsplash.com/photo-1542291026-7eec264c27ff?q=80&w=1600&auto=format&fit=crop";
-  const fullTitle = shopFullBanner ? shopFullBanner.title : "New Arrivals";
+  const fullImg = shopFullBanner ? shopFullBanner.image_url : "https://images.unsplash.com/photo-1495446815901-a7297e633e8d?q=80&w=1600&auto=format&fit=crop";
+  const fullTitle = shopFullBanner ? shopFullBanner.title : "New Book Arrivals";
 
   return (
     <>
@@ -41,7 +41,7 @@ function ShopContent({ products = [], banners = [] }: { products?: any[], banner
             <p className="text-muted-foreground text-base max-w-2xl text-balance sm:text-lg">
               {filter === "recommended" 
                 ? "Handpicked items recommended just for you based on our top sellers and trends."
-                : "Browse our extensive collection of premium footwear. Find your perfect pair today."}
+                : "Browse our extensive collection of books and stationery. Find your next great read today."}
             </p>
           </div>
           
@@ -101,11 +101,11 @@ function ShopContent({ products = [], banners = [] }: { products?: any[], banner
             </div>
             
             <div>
-              <h3 className="font-bold text-lg mb-4 pb-2 border-b">Size</h3>
-              <div className="grid grid-cols-3 gap-2">
-                {[7, 7.5, 8, 8.5, 9, 9.5, 10, 10.5, 11, 12, 13].map((size) => (
-                  <button key={size} className="border border-gray-200 rounded py-2 text-sm hover:border-primary hover:text-primary transition-colors">
-                    {size}
+              <h3 className="font-bold text-lg mb-4 pb-2 border-b">Format</h3>
+              <div className="grid grid-cols-2 gap-2">
+                {["Paperback", "Hardcover", "E-Book", "Stationery"].map((format) => (
+                  <button key={format} className="border border-gray-200 rounded py-2 text-sm hover:border-primary hover:text-primary transition-colors">
+                    {format}
                   </button>
                 ))}
               </div>
@@ -145,8 +145,8 @@ function ShopContent({ products = [], banners = [] }: { products?: any[], banner
               <div className="absolute inset-0 bg-black/40 flex items-center p-8 sm:p-12">
                 <div className="max-w-md">
                   <h3 className="text-white font-bold text-3xl sm:text-4xl mb-3">{fullTitle}</h3>
-                  <p className="text-gray-200 mb-6">Discover the latest trends and elevate your sneaker game with our newest collection.</p>
-                  <a href="/shop?category=sneakers" className="bg-primary text-primary-foreground px-6 py-2.5 rounded-full font-medium hover:bg-primary/90 transition-colors">
+                  <p className="text-gray-200 mb-6">Discover the latest titles and expand your library with our newest collection.</p>
+                  <a href="/shop?category=books" className="bg-primary text-primary-foreground px-6 py-2.5 rounded-full font-medium hover:bg-primary/90 transition-colors">
                     Explore Now
                   </a>
                 </div>

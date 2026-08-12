@@ -4,10 +4,10 @@ import { toast } from "react-hot-toast";
 
 export default function CategoriesPage() {
   const [categories, setCategories] = useState([
-    { id: "CAT-1", name: "Footwear", items: 245, status: "Active", added: "Jan 12, 2026" },
-    { id: "CAT-2", name: "Apparel", items: 892, status: "Active", added: "Jan 15, 2026" },
-    { id: "CAT-3", name: "Accessories", items: 124, status: "Active", added: "Feb 02, 2026" },
-    { id: "CAT-4", name: "Electronics", items: 0, status: "Draft", added: "Jul 10, 2026" },
+    { id: "CAT-1", name: "Fiction & Literature", items: 245, status: "Active", added: "Jan 12, 2026" },
+    { id: "CAT-2", name: "Islamic Books", items: 892, status: "Active", added: "Jan 15, 2026" },
+    { id: "CAT-3", name: "Stationery & School Supplies", items: 124, status: "Active", added: "Feb 02, 2026" },
+    { id: "CAT-4", name: "Children's Books", items: 0, status: "Draft", added: "Jul 10, 2026" },
   ]);
 
   const [openAction, setOpenAction] = useState<number | null>(null);

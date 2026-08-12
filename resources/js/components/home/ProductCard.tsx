@@ -30,9 +30,10 @@ export default function ProductCard({ product }: { product: Product }) {
   const getImageUrl = () => {
     if (product.image) return product.image;
     if (product.images && product.images.length > 0) {
-      return `/storage/${product.images[0].image_path}`;
+      const path = product.images[0].image_path;
+      return path.startsWith('http') ? path : `/storage/${path}`;
     }
-    return "https://via.placeholder.com/400?text=No+Image";
+    return "https://images.unsplash.com/photo-1544947950-fa07a98d237f?q=80&w=400&auto=format&fit=crop";
   };
 
   const handleAddToCart = async (e: React.MouseEvent) => {

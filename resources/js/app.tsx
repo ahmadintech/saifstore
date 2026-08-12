@@ -11,7 +11,7 @@ import ClientLayoutWrapper from './Layouts/ClientLayoutWrapper';
 
 import DashboardLayout from './Layouts/DashboardLayout';
 
-const appName = import.meta.env.VITE_APP_NAME || 'SaifStore';
+const appName = import.meta.env.VITE_APP_NAME || 'Alhakeem Book Store';
 
 createInertiaApp({
     title: (title) => title ? `${title} - ${appName}` : appName,

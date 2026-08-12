@@ -148,7 +148,7 @@ export default function ProductCreate({ categories = [], product = null }: { cat
                     <label className="block text-sm font-bold text-gray-900 mb-2">Product Name</label>
                     <input 
                       type="text" 
-                      placeholder="e.g. Premium Leather Sneakers" 
+                      placeholder="e.g. Things Fall Apart"
                       value={data.name}
                       onChange={(e) => setData('name', e.target.value)}
                       className={cn("w-full bg-gray-50 border border-gray-200 rounded-xl px-4 py-3 text-sm focus:ring-2 focus:ring-primary outline-none transition-all", errors.name && "border-red-500")}
@@ -175,7 +175,7 @@ export default function ProductCreate({ categories = [], product = null }: { cat
                       <label className="block text-sm font-bold text-gray-900 mb-2">Brand</label>
                       <input 
                         type="text" 
-                        placeholder="e.g. Nike, Adidas" 
+                        placeholder="e.g. Penguin Books, Faber-Castell"
                         value={data.brand}
                         onChange={(e) => setData('brand', e.target.value)}
                         className="w-full bg-gray-50 border border-gray-200 rounded-xl px-4 py-3 text-sm focus:ring-2 focus:ring-primary outline-none transition-all"

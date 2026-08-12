@@ -15,58 +15,54 @@ import {
   Send,
   Shield,
 } from "lucide-react";
-import { useState } from "react";
+import { useForm, usePage } from "@inertiajs/react";
 
 export default function Contact() {
-  const [formData, setFormData] = useState({
+  const { globalSettings = {} } = usePage<any>().props;
+
+  const { data, setData, post, processing, reset, wasSuccessful } = useForm({
     name: "",
     email: "",
     subject: "",
     message: "",
   });
-  const [isSubmitting, setIsSubmitting] = useState(false);
-  const [isSubmitted, setIsSubmitted] = useState(false);
 
   const handleInputChange = (
     e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>
   ) => {
     const { name, value } = e.target;
-    setFormData((prev) => ({ ...prev, [name]: value }));
+    setData(name as keyof typeof data, value);
   };
 
-  const handleSubmit = async (e: React.FormEvent) => {
+  const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
-    setIsSubmitting(true);
-
-    await new Promise((resolve) => setTimeout(resolve, 1000));
-
-    setIsSubmitting(false);
-    setIsSubmitted(true);
-
-    setTimeout(() => {
-      setIsSubmitted(false);
-      setFormData({ name: "", email: "", subject: "", message: "" });
-    }, 3000);
+    post("/contact", {
+      preserveScroll: true,
+      onSuccess: () => reset(),
+    });
   };
+
+  const heroTitle = globalSettings.contact_hero_title || "We'd love to hear from you";
+  const heroSubtitle = globalSettings.contact_hero_subtitle || "Have a question, suggestion, or just want to say hello? We're here to help and would love to hear from you.";
 
   const contactInfo = [
     {
       icon: Mail,
       title: "Email Us",
-      details: ["hello@saifstore.com", "support@saifstore.com"],
+      details: [globalSettings.footer_email || "hello@alhakeembookstore.com"],
       description: "Send us an email anytime",
     },
     {
       icon: Phone,
       title: "Call Us",
-      details: ["+1 (555) 123-4567", "+1 (555) 987-6543"],
+      details: [globalSettings.footer_phone || "+234 800 123 4567"],
       description: "Mon-Fri from 8am to 5pm",
     },
     {
       icon: MapPin,
       title: "Visit Us",
-      details: ["123 Fashion Street", "Style City, SC 12345"],
-      description: "Come say hello at our office",
+      details: [globalSettings.footer_address || "Bama Road, beside Hadiza and Sadiq Filling Station, Maiduguri, Borno State, Nigeria"],
+      description: "Come say hello at our store",
     },
     {
       icon: Clock,
@@ -103,14 +99,10 @@ export default function Contact() {
               Get in Touch
             </Badge>
             <h1 className="text-4xl lg:text-6xl font-bold text-foreground mb-6">
-              We&apos;d love to{" "}
-              <span className="text-primary block lg:inline lg:ml-4">
-                hear from you
-              </span>
+              {heroTitle}
             </h1>
             <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
-              Have a question, suggestion, or just want to say hello? We&apos;re
-              here to help and would love to hear from you.
+              {heroSubtitle}
             </p>
           </div>
         </div>
@@ -145,7 +137,7 @@ export default function Contact() {
                           name="name"
                           type="text"
                           placeholder="John Doe"
-                          value={formData.name}
+                          value={data.name}
                           onChange={handleInputChange}
                           required
                           className="bg-background border-border h-14"
@@ -164,7 +156,7 @@ export default function Contact() {
                           name="email"
                           type="email"
                           placeholder="john@example.com"
-                          value={formData.email}
+                          value={data.email}
                           onChange={handleInputChange}
                           required
                           className="bg-background border-border h-14"
@@ -184,7 +176,7 @@ export default function Contact() {
                         name="subject"
                         type="text"
                         placeholder="How can we help you?"
-                        value={formData.subject}
+                        value={data.subject}
                         onChange={handleInputChange}
                         required
                         className="bg-background border-border h-14"
@@ -203,7 +195,7 @@ export default function Contact() {
                         name="message"
                         placeholder="Tell us more about your question or concern..."
                         rows={6}
-                        value={formData.message}
+                        value={data.message}
                         onChange={handleInputChange}
                         required
                         className="bg-background border-border resize-none"
@@ -213,15 +205,15 @@ export default function Contact() {
                     <Button
                       type="submit"
                       size="lg"
-                      disabled={isSubmitting || isSubmitted}
+                      disabled={processing}
                       className="w-full sm:w-auto bg-primary text-primary-foreground hover:bg-primary/90"
                     >
-                      {isSubmitting ? (
+                      {processing ? (
                         <div className="flex items-center gap-2">
                           <div className="w-4 h-4 border-2 border-current border-t-transparent rounded-full animate-spin" />
                           Sending...
                         </div>
-                      ) : isSubmitted ? (
+                      ) : wasSuccessful ? (
                         <div className="flex items-center gap-2">
                           <CheckCircle className="h-4 w-4" />
                           Message Sent!

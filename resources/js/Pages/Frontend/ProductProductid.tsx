@@ -344,7 +344,7 @@ export default function Product({ id, dbProduct }: { id: string | number, dbProd
                 <>
                   <p>{product.description}</p>
                   <p className="mt-4">
-                    Designed to deliver maximum performance and style, this piece is crafted with the highest attention to detail. Experience unparalleled comfort and durability for your everyday lifestyle.
+                    Crafted with premium paper, clear typography, and durable binding, this publication is curated to enrich your knowledge and personal library.
                   </p>
                 </>
               )}

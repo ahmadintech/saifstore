@@ -5,7 +5,8 @@ import { usePage } from "@inertiajs/react";
 import { 
   LayoutDashboard, ShoppingBag, Users, Settings, 
   Menu, Bell, Sun, Moon, Search, User, LogOut, ChevronLeft, ChevronRight,
-  PackageSearch, Star, Image as ImageIcon, BarChart3, CreditCard, LayoutList, Heart, Truck
+  PackageSearch, Star, Image as ImageIcon, BarChart3, CreditCard, LayoutList, Heart, Truck,
+  ShieldCheck, Mail
 } from "lucide-react";
 import { cn } from "@/lib/utils";
 
@@ -66,6 +67,7 @@ export default function DashboardLayout({ children }: { children: React.ReactNod
   const toggleMobileSidebar = () => setIsMobileSidebarOpen(!isMobileSidebarOpen);
 
   const isAdmin = user?.roles?.[0]?.name === 'Super Admin' || user?.roles?.[0]?.name === 'Manager';
+  const isSuperAdmin = user?.roles?.[0]?.name === 'Super Admin';
 
   const menuItems = [
     { icon: LayoutDashboard, label: "Overview", href: "/dashboard", show: true },
@@ -76,7 +78,9 @@ export default function DashboardLayout({ children }: { children: React.ReactNod
     { icon: CreditCard, label: isAdmin ? "Transactions" : "Payments", href: "/dashboard/transactions", show: true },
     { icon: Star, label: "Reviews", href: "/dashboard/reviews", show: isAdmin },
     { icon: ImageIcon, label: "Banners", href: "/dashboard/banners", show: isAdmin },
+    { icon: Mail, label: "Contact Messages", href: "/dashboard/contact-messages", show: isAdmin },
     { icon: BarChart3, label: "Analytics", href: "/dashboard/analytics", show: isAdmin },
+    { icon: ShieldCheck, label: "Roles & Permissions", href: "/dashboard/roles", show: isSuperAdmin },
     { icon: Bell, label: "Notifications", href: "/dashboard/notifications", show: true },
     { icon: Heart, label: "Wishlist", href: "/wishlist", show: true },
     { icon: Truck, label: "Track Order", href: "/track-order", show: true },
@@ -88,7 +92,10 @@ export default function DashboardLayout({ children }: { children: React.ReactNod
     <>
       <div className="h-16 flex items-center justify-between px-4 border-b border-gray-200">
         {(isSidebarOpen || isMobileSidebarOpen) && (
-          <span className="text-xl font-black text-primary tracking-tight">SAIFSTORE</span>
+          <Link href="/" className="flex items-center gap-2">
+            <img src="/images/logo-icon.png" alt="Alhakeem Bookstore Logo" className="h-9 w-auto object-contain rounded-lg" />
+            <span className="text-base font-black text-gray-900 tracking-tight">ALHAKEEM<span className="text-primary">BOOKS</span></span>
+          </Link>
         )}
         <button 
           onClick={isMobileSidebarOpen ? toggleMobileSidebar : toggleSidebar} 

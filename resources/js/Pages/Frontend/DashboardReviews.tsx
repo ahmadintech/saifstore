@@ -2,10 +2,10 @@ import { Search, Filter, Star, CheckCircle, XCircle, MoreHorizontal, MessageSqua
 
 export default function ReviewsPage() {
   const reviews = [
-    { id: "REV-001", customer: "Sarah Jenkins", product: "Premium Leather Sneakers", rating: 5, text: "Absolutely fantastic shoes! The quality is unmatched and they are super comfortable.", date: "2 days ago", status: "Approved" },
-    { id: "REV-002", customer: "Michael Ross", product: "Minimalist Watch", rating: 4, text: "Great watch for the price. The strap is a bit stiff initially but softens up.", date: "3 days ago", status: "Pending" },
-    { id: "REV-003", customer: "Emily Davis", product: "Classic Cotton T-Shirt", rating: 2, text: "Shrank after the first wash. Very disappointed with the quality.", date: "4 days ago", status: "Rejected" },
-    { id: "REV-004", customer: "David Chen", product: "Running Shoes", rating: 5, text: "Best running shoes I've ever owned. Highly recommend to everyone.", date: "1 week ago", status: "Approved" },
+    { id: "REV-001", customer: "Sarah Jenkins", product: "Things Fall Apart", rating: 5, text: "Absolutely fantastic book! Arrived in perfect condition and the story is unforgettable.", date: "2 days ago", status: "Approved" },
+    { id: "REV-002", customer: "Michael Ross", product: "Riyad as-Salihin", rating: 4, text: "Great book for the price. The binding is a bit stiff initially but softens up.", date: "3 days ago", status: "Pending" },
+    { id: "REV-003", customer: "Emily Davis", product: "A5 Hardcover Notebook", rating: 2, text: "Pages started tearing after light use. Very disappointed with the quality.", date: "4 days ago", status: "Rejected" },
+    { id: "REV-004", customer: "David Chen", product: "The 7 Habits of Highly Effective People", rating: 5, text: "Best self-development book I've ever owned. Highly recommend to everyone.", date: "1 week ago", status: "Approved" },
   ];
 
   return (

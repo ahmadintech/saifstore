@@ -9,9 +9,9 @@ interface FeaturesProps {
 
 export default function Features({ shippingInfo, warrantyInfo, returnPolicy }: FeaturesProps) {
   const features = [
-    { icon: Truck, title: "Shipping", desc: shippingInfo || "Free Shipping On orders over ₦50" },
-    { icon: Shield, title: "Warranty", desc: warrantyInfo || "1 year guarantee" },
-    { icon: RotateCcw, title: "Returns", desc: returnPolicy || "30-day return policy" },
+    { icon: Truck, title: "Shipping", desc: shippingInfo || "Nationwide delivery across Nigeria" },
+    { icon: Shield, title: "Authenticity", desc: warrantyInfo || "100% Genuine Publications Guarantee" },
+    { icon: RotateCcw, title: "Returns", desc: returnPolicy || "14-day return & exchange policy" },
   ];
   return (
     <Card className="mb-16">

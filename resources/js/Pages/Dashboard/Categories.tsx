@@ -3,20 +3,22 @@ import { useState, useEffect } from "react";
 import { Search, Plus, MoreHorizontal, CheckCircle2, X, AlertTriangle, Trash2 } from "lucide-react";
 import { toast } from "react-hot-toast";
 
-import { router } from "@inertiajs/react";
+import { router, useForm } from "@inertiajs/react";
 
 export default function CategoriesPage({ categories = [] }: { categories?: any[] }) {
 
   const [openAction, setOpenAction] = useState<number | null>(null);
-  
+
   // Modals state
   const [isAddModalOpen, setIsAddModalOpen] = useState(false);
   const [isDeleteModalOpen, setIsDeleteModalOpen] = useState(false);
   const [categoryToDelete, setCategoryToDelete] = useState<number | null>(null);
+  const [editingId, setEditingId] = useState<string | null>(null);
 
-  // Form state
-  const [newCatName, setNewCatName] = useState("");
-  const [newCatStatus, setNewCatStatus] = useState("Active");
+  const { data, setData, post, processing, reset, errors, clearErrors } = useForm({
+    name: "",
+    status: "Active",
+  });
 
   // Handle clicking outside action dropdowns
   useEffect(() => {
@@ -27,21 +29,39 @@ export default function CategoriesPage({ categories = [] }: { categories?: any[]
     return () => document.removeEventListener("click", handleClickOutside);
   }, [openAction]);
 
-  const handleAddCategory = (e: React.FormEvent) => {
+  const openAddModal = () => {
+    setEditingId(null);
+    reset();
+    clearErrors();
+    setIsAddModalOpen(true);
+  };
+
+  const openEditModal = (cat: any) => {
+    setEditingId(cat.id);
+    setData({ name: cat.name, status: cat.status });
+    clearErrors();
+    setOpenAction(null);
+    setIsAddModalOpen(true);
+  };
+
+  const closeModal = () => {
+    setIsAddModalOpen(false);
+    setEditingId(null);
+    reset();
+    clearErrors();
+  };
+
+  const handleSubmitCategory = (e: React.FormEvent) => {
     e.preventDefault();
-    if (!newCatName.trim()) {
+    if (!data.name.trim()) {
       toast.error("Category name is required");
       return;
     }
-    router.post('/dashboard/categories', {
-      name: newCatName,
-      status: newCatStatus
-    }, {
+    const url = editingId ? `/dashboard/categories/${editingId}` : '/dashboard/categories';
+    post(url, {
       onSuccess: () => {
-        setIsAddModalOpen(false);
-        setNewCatName("");
-        setNewCatStatus("Active");
-        toast.success(`${newCatName} category added successfully!`);
+        closeModal();
+        toast.success(editingId ? `${data.name} category updated successfully!` : `${data.name} category added successfully!`);
       }
     });
   };
@@ -72,8 +92,8 @@ export default function CategoriesPage({ categories = [] }: { categories?: any[]
           <h1 className="text-3xl font-bold tracking-tight text-gray-900">Categories</h1>
           <p className="text-gray-500 mt-1">Organize your products into collections.</p>
         </div>
-        <button 
-          onClick={() => setIsAddModalOpen(true)}
+        <button
+          onClick={openAddModal}
           className="flex items-center gap-2 bg-primary text-white px-5 py-2.5 rounded-xl font-medium hover:bg-primary/90 transition-colors shadow-sm"
         >
           <Plus className="w-4 h-4" /> Add Category
@@ -142,7 +162,7 @@ export default function CategoriesPage({ categories = [] }: { categories?: any[]
                           onClick={(e) => e.stopPropagation()}
                           className="absolute right-0 top-full mt-1 w-36 bg-white border border-gray-100 rounded-lg shadow-xl z-50 flex flex-col overflow-hidden animate-in fade-in slide-in-from-top-1 duration-200"
                         >
-                          <button onClick={() => { setOpenAction(null); toast("Editing coming soon!"); }} className="px-4 py-2.5 text-left text-xs font-medium hover:bg-gray-50 text-primary w-full">Edit Category</button>
+                          <button onClick={() => openEditModal(cat)} className="px-4 py-2.5 text-left text-xs font-medium hover:bg-gray-50 text-primary w-full">Edit Category</button>
                           <button onClick={() => confirmDelete(idx)} className="px-4 py-2.5 text-left text-xs font-medium hover:bg-red-50 text-red-600 border-t border-gray-100 w-full flex items-center gap-2"><Trash2 className="w-3.5 h-3.5" /> Delete</button>
                         </div>
                       )}
@@ -155,35 +175,36 @@ export default function CategoriesPage({ categories = [] }: { categories?: any[]
         </div>
       </div>
 
-      {/* Add Category Modal */}
+      {/* Add/Edit Category Modal */}
       {isAddModalOpen && (
         <>
-          <div className="fixed inset-0 bg-gray-900/50 backdrop-blur-sm z-[80]" onClick={() => setIsAddModalOpen(false)}></div>
+          <div className="fixed inset-0 bg-gray-900/50 backdrop-blur-sm z-[80]" onClick={closeModal}></div>
           <div className="fixed left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-full max-w-md bg-white rounded-2xl shadow-2xl z-[90] animate-in zoom-in-95 duration-200 overflow-hidden">
             <div className="flex items-center justify-between px-6 py-4 border-b border-gray-100">
-              <h3 className="font-bold text-lg text-gray-900">Add New Category</h3>
-              <button onClick={() => setIsAddModalOpen(false)} className="p-2 text-gray-400 hover:text-gray-900 rounded-lg hover:bg-gray-100 transition-colors">
+              <h3 className="font-bold text-lg text-gray-900">{editingId ? "Edit Category" : "Add New Category"}</h3>
+              <button onClick={closeModal} className="p-2 text-gray-400 hover:text-gray-900 rounded-lg hover:bg-gray-100 transition-colors">
                 <X className="w-5 h-5" />
               </button>
             </div>
-            <form onSubmit={handleAddCategory} className="p-6">
+            <form onSubmit={handleSubmitCategory} className="p-6">
               <div className="space-y-4">
                 <div>
                   <label className="block text-sm font-bold text-gray-900 mb-2">Category Name</label>
-                  <input 
-                    type="text" 
-                    value={newCatName}
-                    onChange={(e) => setNewCatName(e.target.value)}
-                    placeholder="e.g. Winter Collection" 
-                    className="w-full bg-gray-50 border border-gray-200 rounded-xl px-4 py-3 text-sm focus:ring-2 focus:ring-primary outline-none transition-all" 
+                  <input
+                    type="text"
+                    value={data.name}
+                    onChange={(e) => setData("name", e.target.value)}
+                    placeholder="e.g. Winter Collection"
+                    className="w-full bg-gray-50 border border-gray-200 rounded-xl px-4 py-3 text-sm focus:ring-2 focus:ring-primary outline-none transition-all"
                     autoFocus
                   />
+                  {errors.name && <p className="text-red-600 text-xs mt-1">{errors.name}</p>}
                 </div>
                 <div>
                   <label className="block text-sm font-bold text-gray-900 mb-2">Status</label>
-                  <select 
-                    value={newCatStatus}
-                    onChange={(e) => setNewCatStatus(e.target.value)}
+                  <select
+                    value={data.status}
+                    onChange={(e) => setData("status", e.target.value)}
                     className="w-full bg-gray-50 border border-gray-200 rounded-xl px-4 py-3 text-sm focus:ring-2 focus:ring-primary outline-none transition-all appearance-none cursor-pointer"
                   >
                     <option value="Active">Active</option>
@@ -192,8 +213,8 @@ export default function CategoriesPage({ categories = [] }: { categories?: any[]
                 </div>
               </div>
               <div className="mt-8 flex items-center justify-end gap-3">
-                <button type="button" onClick={() => setIsAddModalOpen(false)} className="px-5 py-2.5 rounded-xl font-medium text-gray-600 hover:bg-gray-100 transition-colors">Cancel</button>
-                <button type="submit" className="px-5 py-2.5 rounded-xl font-medium bg-primary text-white hover:bg-primary/90 shadow-sm transition-colors">Save Category</button>
+                <button type="button" onClick={closeModal} className="px-5 py-2.5 rounded-xl font-medium text-gray-600 hover:bg-gray-100 transition-colors">Cancel</button>
+                <button type="submit" disabled={processing} className="px-5 py-2.5 rounded-xl font-medium bg-primary text-white hover:bg-primary/90 shadow-sm transition-colors disabled:opacity-50">{editingId ? "Update Category" : "Save Category"}</button>
               </div>
             </form>
           </div>

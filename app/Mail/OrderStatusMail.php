@@ -32,7 +32,7 @@ class OrderStatusMail extends Mailable
     public function envelope(): Envelope
     {
         return new Envelope(
-            subject: 'SaifStore - Update on your Order #' . substr($this->order->id, 0, 8),
+            subject: 'Alhakeem Book Store - Update on your Order #' . substr($this->order->id, 0, 8),
         );
     }
 

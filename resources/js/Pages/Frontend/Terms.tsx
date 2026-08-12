@@ -1,34 +1,45 @@
-export default function TermsOfServicePage() {
+import { usePage } from '@inertiajs/react';
+
+export default function TermsPage() {
+  const { globalSettings } = usePage<any>().props;
+  const customContent = globalSettings?.terms_service_content;
+
   return (
     <div className="bg-background py-16 px-4 sm:px-6">
-      <div className="max-w-3xl mx-auto prose prose-blue prose-lg">
-        <h1 className="text-4xl font-bold text-gray-900 mb-8 text-center">Terms of Service</h1>
+      <div className="max-w-4xl mx-auto">
+        <h1 className="text-4xl font-extrabold text-gray-900 mb-8 text-center tracking-tight">Terms of Service</h1>
         
-        <div className="bg-white p-8 rounded-2xl shadow-sm border border-gray-100">
-          <p className="text-gray-600 mb-6 leading-relaxed">
-            Last updated: July 13, 2026<br/><br/>
-            Welcome to Saif Store. By accessing or using our website, you agree to be bound by these Terms of Service and all applicable laws and regulations. If you do not agree with any of these terms, you are prohibited from using or accessing this site.
+        <div className="bg-white p-8 sm:p-10 rounded-2xl shadow-sm border border-gray-100 space-y-6">
+          <p className="text-xs font-semibold text-gray-400 uppercase tracking-widest border-b border-gray-100 pb-4">
+            Alhakeem Bookstore • Last updated: July 2026
           </p>
 
-          <h2 className="text-2xl font-bold text-gray-900 mt-8 mb-4">1. Use License</h2>
-          <p className="text-gray-600 mb-6 leading-relaxed">
-            Permission is granted to temporarily download one copy of the materials (information or software) on Saif Store's website for personal, non-commercial transitory viewing only.
-          </p>
+          {customContent ? (
+            <div className="prose prose-gray max-w-none whitespace-pre-wrap text-gray-700 leading-relaxed">
+              {customContent}
+            </div>
+          ) : (
+            <div className="space-y-6 text-gray-600 leading-relaxed">
+              <p>
+                Welcome to Alhakeem Bookstore! These terms and conditions outline the rules and regulations for the use of Alhakeem Bookstore's Website and Retail Services.
+              </p>
 
-          <h2 className="text-2xl font-bold text-gray-900 mt-8 mb-4">2. Product Availability & Pricing</h2>
-          <p className="text-gray-600 mb-6 leading-relaxed">
-            All products are subject to availability. We reserve the right to limit the quantity of products we supply, supply only part of an order or divide up orders. We also reserve the right to alter the terms or duration of any special offers or sale promotions. Pricing is subject to change without notice.
-          </p>
+              <h2 className="text-2xl font-bold text-gray-900 mt-8 mb-4">1. Product Authenticity Guarantee</h2>
+              <p>
+                All books, Holy Quran editions, Islamic literature, and stationery products sold at Alhakeem Bookstore are guaranteed 100% genuine and sourced directly from verified global publishers.
+              </p>
 
-          <h2 className="text-2xl font-bold text-gray-900 mt-8 mb-4">3. Authenticity Guarantee</h2>
-          <p className="text-gray-600 mb-6 leading-relaxed">
-            We stand behind the authenticity of every product we sell. All items undergo a thorough inspection process. If an item is proven to be inauthentic, we will provide a full refund including shipping costs.
-          </p>
-          
-          <h2 className="text-2xl font-bold text-gray-900 mt-8 mb-4">4. Limitations</h2>
-          <p className="text-gray-600 mb-6 leading-relaxed">
-            In no event shall Saif Store or its suppliers be liable for any damages (including, without limitation, damages for loss of data or profit, or due to business interruption) arising out of the use or inability to use the materials on Saif Store's website.
-          </p>
+              <h2 className="text-2xl font-bold text-gray-900 mt-8 mb-4">2. Orders and Payment</h2>
+              <p>
+                All prices are quoted in Nigerian Naira (NGN). Orders are confirmed upon successful payment verification.
+              </p>
+
+              <h2 className="text-2xl font-bold text-gray-900 mt-8 mb-4">3. Delivery & Dispatch</h2>
+              <p>
+                Delivery times vary by destination state. Orders within Maiduguri are delivered same-day or next-day, while interstate shipping typically takes 2-5 business days.
+              </p>
+            </div>
+          )}
         </div>
       </div>
     </div>

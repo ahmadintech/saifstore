@@ -27,6 +27,18 @@ class CategoryController extends Controller
         return redirect()->back()->with('success', 'Category created successfully.');
     }
 
+    public function update(Request $request, Category $category)
+    {
+        $validated = $request->validate([
+            'name' => 'required|string|max:255',
+            'status' => 'required|string|in:Active,Draft',
+        ]);
+
+        $category->update($validated);
+
+        return redirect()->back()->with('success', 'Category updated successfully.');
+    }
+
     public function destroy(Category $category)
     {
         $category->delete();

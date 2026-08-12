@@ -1,192 +1,192 @@
 [
   {
     "id": 1,
-    "name": "AirFlex Runner",
-    "price": 89,
-    "image": "https://images.unsplash.com/photo-1579338559194-a162d19bf842?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
-    "description": "Lightweight running sneakers designed for speed and comfort. Breathable mesh and durable sole. This premium product is crafted with the highest quality materials to ensure longevity and ultimate comfort. Whether you're hitting the streets or heading to an event, this piece will elevate your style effortlessly. Pair it with your favorite outfit for a standout look.",
+    "name": "Things Fall Apart",
+    "price": 4500,
+    "image": "https://images.unsplash.com/photo-1544947950-fa07a98d237f?q=80&w=687&auto=format&fit=crop",
+    "description": "Chinua Achebe's classic novel of tradition, change, and the colonial encounter in pre-colonial Nigeria. This bestselling work of African literature is a must-read for students and lovers of great fiction alike.",
     "details": [
-      "Premium quality materials",
-      "Durable and long-lasting",
-      "Comfortable fit for all-day wear",
-      "Easy to clean and maintain"
+      "Author: Chinua Achebe",
+      "Publisher: Heinemann African Writers Series",
+      "Paperback, 209 pages",
+      "Language: English"
     ],
     "images": [
-      "https://images.unsplash.com/photo-1579338559194-a162d19bf842?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
-      "https://images.unsplash.com/photo-1542291026-7eec264c27ff?q=80&w=1000&auto=format&fit=crop",
-      "https://images.unsplash.com/photo-1579338559194-a162d19bf842?q=80&w=1000&auto=format&fit=crop",
-      "https://images.unsplash.com/photo-1608231387042-66d1773070a5?q=80&w=1000&auto=format&fit=crop"
+      "https://images.unsplash.com/photo-1544947950-fa07a98d237f?q=80&w=687&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1512820790803-83ca734da794?q=80&w=1000&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1495446815901-a7297e633e8d?q=80&w=1000&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1524578271613-d550eacf6090?q=80&w=1000&auto=format&fit=crop"
     ]
   },
   {
     "id": 2,
-    "name": "Urban Street Pro",
-    "price": 99,
-    "image": "https://images.unsplash.com/photo-1608667508764-33cf0726b13a?q=80&w=880&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
-    "description": "Minimalist sneakers for everyday wear. Premium leather with a modern urban look. This premium product is crafted with the highest quality materials to ensure longevity and ultimate comfort. Whether you're hitting the streets or heading to an event, this piece will elevate your style effortlessly. Pair it with your favorite outfit for a standout look.",
+    "name": "The Noble Quran (English Translation & Arabic)",
+    "price": 14000,
+    "image": "https://images.unsplash.com/photo-1609599006353-e629aaabfeae?q=80&w=880&auto=format&fit=crop",
+    "description": "A clear and authoritative English translation of the meanings of the Holy Quran, presented alongside the original Arabic text with gold-embossed hardcover binding.",
     "details": [
-      "Premium quality materials",
-      "Durable and long-lasting",
-      "Comfortable fit for all-day wear",
-      "Easy to clean and maintain"
+      "Author: Dr. Muhammad Taqi-ud-Din Al-Hilali & Dr. Muhammad Muhsin Khan",
+      "Publisher: Dar-us-Salam",
+      "Hardcover, 960 pages",
+      "Language: English/Arabic"
     ],
     "images": [
-      "https://images.unsplash.com/photo-1608667508764-33cf0726b13a?q=80&w=880&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
-      "https://images.unsplash.com/photo-1542291026-7eec264c27ff?q=80&w=1000&auto=format&fit=crop",
-      "https://images.unsplash.com/photo-1579338559194-a162d19bf842?q=80&w=1000&auto=format&fit=crop",
-      "https://images.unsplash.com/photo-1608231387042-66d1773070a5?q=80&w=1000&auto=format&fit=crop"
+      "https://images.unsplash.com/photo-1609599006353-e629aaabfeae?q=80&w=880&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1507842217343-583bb7270b66?q=80&w=1000&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1512820790803-83ca734da794?q=80&w=1000&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1544947950-fa07a98d237f?q=80&w=1000&auto=format&fit=crop"
     ]
   },
   {
     "id": 3,
-    "name": "Classic Court 90s",
-    "price": 79,
-    "image": "https://images.unsplash.com/photo-1465453869711-7e174808ace9?q=80&w=1176&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
-    "description": "Retro-inspired sneakers with a tennis court vibe. Perfect balance between comfort and style. This premium product is crafted with the highest quality materials to ensure longevity and ultimate comfort. Whether you're hitting the streets or heading to an event, this piece will elevate your style effortlessly. Pair it with your favorite outfit for a standout look.",
+    "name": "Riyad as-Salihin (Gardens of the Righteous)",
+    "price": 8500,
+    "image": "https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?q=80&w=1176&auto=format&fit=crop",
+    "description": "A timeless collection of hadith compiled by Imam an-Nawawi, covering the essentials of faith, character, worship, and daily conduct.",
     "details": [
-      "Premium quality materials",
-      "Durable and long-lasting",
-      "Comfortable fit for all-day wear",
-      "Easy to clean and maintain"
+      "Author: Imam an-Nawawi",
+      "Publisher: Dar-us-Salam",
+      "Hardcover, 480 pages",
+      "Language: English/Arabic"
     ],
     "images": [
-      "https://images.unsplash.com/photo-1465453869711-7e174808ace9?q=80&w=1176&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
-      "https://images.unsplash.com/photo-1542291026-7eec264c27ff?q=80&w=1000&auto=format&fit=crop",
-      "https://images.unsplash.com/photo-1579338559194-a162d19bf842?q=80&w=1000&auto=format&fit=crop",
-      "https://images.unsplash.com/photo-1608231387042-66d1773070a5?q=80&w=1000&auto=format&fit=crop"
+      "https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?q=80&w=1176&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1609599006353-e629aaabfeae?q=80&w=1000&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1512820790803-83ca734da794?q=80&w=1000&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1524578271613-d550eacf6090?q=80&w=1000&auto=format&fit=crop"
     ]
   },
   {
     "id": 4,
-    "name": "Volt Edge",
-    "price": 119,
-    "image": "https://images.unsplash.com/photo-1512374382149-233c42b6a83b?q=80&w=735&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
-    "description": "Performance sneakers with bold details. Responsive cushioning for all-day energy. This premium product is crafted with the highest quality materials to ensure longevity and ultimate comfort. Whether you're hitting the streets or heading to an event, this piece will elevate your style effortlessly. Pair it with your favorite outfit for a standout look.",
+    "name": "Carved Wooden Quran & Book Stand (Rehal)",
+    "price": 12500,
+    "image": "https://images.unsplash.com/photo-1609599006353-e629aaabfeae?q=80&w=735&auto=format&fit=crop",
+    "description": "Hand-carved solid teak wood bookstand (Rehal) with geometric Islamic motifs. Folds flat for storage and holds heavy reference books or the Holy Quran comfortably.",
     "details": [
-      "Premium quality materials",
-      "Durable and long-lasting",
-      "Comfortable fit for all-day wear",
-      "Easy to clean and maintain"
+      "Brand: Alhakeem Crafts",
+      "Material: Solid Teak Wood",
+      "Crafting: Hand-carved geometric patterns",
+      "Foldable: Yes"
     ],
     "images": [
-      "https://images.unsplash.com/photo-1512374382149-233c42b6a83b?q=80&w=735&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
-      "https://images.unsplash.com/photo-1542291026-7eec264c27ff?q=80&w=1000&auto=format&fit=crop",
-      "https://images.unsplash.com/photo-1579338559194-a162d19bf842?q=80&w=1000&auto=format&fit=crop",
-      "https://images.unsplash.com/photo-1608231387042-66d1773070a5?q=80&w=1000&auto=format&fit=crop"
+      "https://images.unsplash.com/photo-1609599006353-e629aaabfeae?q=80&w=735&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1507842217343-583bb7270b66?q=80&w=1000&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1544947950-fa07a98d237f?q=80&w=1000&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1512820790803-83ca734da794?q=80&w=1000&auto=format&fit=crop"
     ]
   },
   {
     "id": 5,
-    "name": "Zenith Flow",
-    "price": 129,
-    "image": "https://images.unsplash.com/photo-1608231387042-66d1773070a5?q=80&w=1074&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
-    "description": "Premium lifestyle sneakers blending high-quality knit material and futuristic design. This premium product is crafted with the highest quality materials to ensure longevity and ultimate comfort. Whether you're hitting the streets or heading to an event, this piece will elevate your style effortlessly. Pair it with your favorite outfit for a standout look.",
+    "name": "Atomic Habits",
+    "price": 8500,
+    "image": "https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?q=80&w=1074&auto=format&fit=crop",
+    "description": "James Clear's bestselling guide to building good habits and breaking bad ones, one small change at a time.",
     "details": [
-      "Premium quality materials",
-      "Durable and long-lasting",
-      "Comfortable fit for all-day wear",
-      "Easy to clean and maintain"
+      "Author: James Clear",
+      "Publisher: Penguin Random House",
+      "Paperback, 320 pages",
+      "Language: English"
     ],
     "images": [
-      "https://images.unsplash.com/photo-1608231387042-66d1773070a5?q=80&w=1074&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
-      "https://images.unsplash.com/photo-1542291026-7eec264c27ff?q=80&w=1000&auto=format&fit=crop",
-      "https://images.unsplash.com/photo-1579338559194-a162d19bf842?q=80&w=1000&auto=format&fit=crop",
-      "https://images.unsplash.com/photo-1608231387042-66d1773070a5?q=80&w=1000&auto=format&fit=crop"
+      "https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?q=80&w=1074&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1568205612837-017257d2310a?q=80&w=1000&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1531346878377-a5be20888e57?q=80&w=1000&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1544947950-fa07a98d237f?q=80&w=1000&auto=format&fit=crop"
     ]
   },
   {
     "id": 6,
-    "name": "Street Vibe Low",
-    "price": 69,
-    "image": "https://images.unsplash.com/photo-1511556532299-8f662fc26c06?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
-    "description": "Casual low-top sneakers with a timeless silhouette. Built for versatility and comfort. This premium product is crafted with the highest quality materials to ensure longevity and ultimate comfort. Whether you're hitting the streets or heading to an event, this piece will elevate your style effortlessly. Pair it with your favorite outfit for a standout look.",
+    "name": "The Sealed Nectar (Ar-Raheeq Al-Makhtum)",
+    "price": 9500,
+    "image": "https://images.unsplash.com/photo-1507842217343-583bb7270b66?q=80&w=1170&auto=format&fit=crop",
+    "description": "An award-winning biography of Prophet Muhammad (peace be upon him), known for its meticulous research and captivating narrative.",
     "details": [
-      "Premium quality materials",
-      "Durable and long-lasting",
-      "Comfortable fit for all-day wear",
-      "Easy to clean and maintain"
+      "Author: Safi-ur-Rahman al-Mubarakpuri",
+      "Publisher: Dar-us-Salam",
+      "Hardcover, 528 pages",
+      "Language: English"
     ],
     "images": [
-      "https://images.unsplash.com/photo-1511556532299-8f662fc26c06?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
-      "https://images.unsplash.com/photo-1542291026-7eec264c27ff?q=80&w=1000&auto=format&fit=crop",
-      "https://images.unsplash.com/photo-1579338559194-a162d19bf842?q=80&w=1000&auto=format&fit=crop",
-      "https://images.unsplash.com/photo-1608231387042-66d1773070a5?q=80&w=1000&auto=format&fit=crop"
+      "https://images.unsplash.com/photo-1507842217343-583bb7270b66?q=80&w=1170&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1512820790803-83ca734da794?q=80&w=1000&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1524578271613-d550eacf6090?q=80&w=1000&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1495446815901-a7297e633e8d?q=80&w=1000&auto=format&fit=crop"
     ]
   },
   {
     "id": 7,
-    "name": "Nova Horizon",
-    "price": 109,
-    "image": "https://images.unsplash.com/photo-1516767254874-281bffac9e9a?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
-    "description": "High-top sneakers crafted with suede and mesh. Perfect mix of streetwear and performance. This premium product is crafted with the highest quality materials to ensure longevity and ultimate comfort. Whether you're hitting the streets or heading to an event, this piece will elevate your style effortlessly. Pair it with your favorite outfit for a standout look.",
+    "name": "Clip-On LED Rechargeable Book Light",
+    "price": 5500,
+    "image": "https://images.unsplash.com/photo-1583485088034-697b5bc36b30?q=80&w=1170&auto=format&fit=crop",
+    "description": "Flexible clip-on book light featuring 3 color modes and dimmable LEDs. Perfect for reading at night without straining your eyes.",
     "details": [
-      "Premium quality materials",
-      "Durable and long-lasting",
-      "Comfortable fit for all-day wear",
-      "Easy to clean and maintain"
+      "Brand: LuminaRead",
+      "Battery: 1000mAh USB-C Rechargeable",
+      "Modes: Warm, White, Daylight",
+      "360 Degree Flexible Neck"
     ],
     "images": [
-      "https://images.unsplash.com/photo-1516767254874-281bffac9e9a?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
-      "https://images.unsplash.com/photo-1542291026-7eec264c27ff?q=80&w=1000&auto=format&fit=crop",
-      "https://images.unsplash.com/photo-1579338559194-a162d19bf842?q=80&w=1000&auto=format&fit=crop",
-      "https://images.unsplash.com/photo-1608231387042-66d1773070a5?q=80&w=1000&auto=format&fit=crop"
+      "https://images.unsplash.com/photo-1583485088034-697b5bc36b30?q=80&w=1170&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1544947950-fa07a98d237f?q=80&w=1000&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1512820790803-83ca734da794?q=80&w=1000&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1495446815901-a7297e633e8d?q=80&w=1000&auto=format&fit=crop"
     ]
   },
   {
     "id": 8,
-    "name": "Pulse React",
-    "price": 99,
-    "image": "https://images.unsplash.com/photo-1560769629-975ec94e6a86?q=80&w=764&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
-    "description": "Dynamic sneakers with responsive cushioning. Designed for training and everyday comfort. This premium product is crafted with the highest quality materials to ensure longevity and ultimate comfort. Whether you're hitting the streets or heading to an event, this piece will elevate your style effortlessly. Pair it with your favorite outfit for a standout look.",
+    "name": "Half of a Yellow Sun",
+    "price": 7500,
+    "image": "https://images.unsplash.com/photo-1512820790803-83ca734da794?q=80&w=764&auto=format&fit=crop",
+    "description": "Chimamanda Ngozi Adichie's acclaimed novel set during the Nigerian Civil War, exploring love, loyalty, and human spirit.",
     "details": [
-      "Premium quality materials",
-      "Durable and long-lasting",
-      "Comfortable fit for all-day wear",
-      "Easy to clean and maintain"
+      "Author: Chimamanda Ngozi Adichie",
+      "Publisher: Farafina",
+      "Paperback, 448 pages",
+      "Language: English"
     ],
     "images": [
-      "https://images.unsplash.com/photo-1560769629-975ec94e6a86?q=80&w=764&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
-      "https://images.unsplash.com/photo-1542291026-7eec264c27ff?q=80&w=1000&auto=format&fit=crop",
-      "https://images.unsplash.com/photo-1579338559194-a162d19bf842?q=80&w=1000&auto=format&fit=crop",
-      "https://images.unsplash.com/photo-1608231387042-66d1773070a5?q=80&w=1000&auto=format&fit=crop"
+      "https://images.unsplash.com/photo-1512820790803-83ca734da794?q=80&w=764&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1531346878377-a5be20888e57?q=80&w=1000&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1568205612837-017257d2310a?q=80&w=1000&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1512820790803-83ca734da794?q=80&w=1000&auto=format&fit=crop"
     ]
   },
   {
     "id": 9,
-    "name": "Core Street Retro",
-    "price": 85,
-    "image": "https://images.unsplash.com/photo-1621315271772-28b1f3a5df87?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
-    "description": "Old-school sneakers inspired by 80s basketball. Durable construction with vintage vibes. This premium product is crafted with the highest quality materials to ensure longevity and ultimate comfort. Whether you're hitting the streets or heading to an event, this piece will elevate your style effortlessly. Pair it with your favorite outfit for a standout look.",
+    "name": "Premium 99-Bead Wooden Prayer Beads (Tasbih)",
+    "price": 4500,
+    "image": "https://images.unsplash.com/photo-1507842217343-583bb7270b66?q=80&w=687&auto=format&fit=crop",
+    "description": "Smooth, hand-polished 99-bead tasbih made from natural sandalwood, with decorative tassel for daily dhikr and spiritual reflection.",
     "details": [
-      "Premium quality materials",
-      "Durable and long-lasting",
-      "Comfortable fit for all-day wear",
-      "Easy to clean and maintain"
+      "Brand: Al-Noor",
+      "Bead Count: 99 Beads",
+      "Material: Natural Sandalwood",
+      "Includes Tassel"
     ],
     "images": [
-      "https://images.unsplash.com/photo-1621315271772-28b1f3a5df87?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
-      "https://images.unsplash.com/photo-1542291026-7eec264c27ff?q=80&w=1000&auto=format&fit=crop",
-      "https://images.unsplash.com/photo-1579338559194-a162d19bf842?q=80&w=1000&auto=format&fit=crop",
-      "https://images.unsplash.com/photo-1608231387042-66d1773070a5?q=80&w=1000&auto=format&fit=crop"
+      "https://images.unsplash.com/photo-1507842217343-583bb7270b66?q=80&w=687&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1609599006353-e629aaabfeae?q=80&w=1000&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1521587760476-6c12a4b040da?q=80&w=1000&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1544947950-fa07a98d237f?q=80&w=1000&auto=format&fit=crop"
     ]
   },
   {
     "id": 10,
-    "name": "AeroFlex Lite",
-    "price": 75,
-    "image": "https://images.unsplash.com/photo-1496202703211-aa28e9500c30?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
-    "description": "Ultra-light sneakers designed for everyday mobility. Breathable and flexible design. This premium product is crafted with the highest quality materials to ensure longevity and ultimate comfort. Whether you're hitting the streets or heading to an event, this piece will elevate your style effortlessly. Pair it with your favorite outfit for a standout look.",
+    "name": "PaperCraft A5 Hardcover Journal",
+    "price": 2500,
+    "image": "https://images.unsplash.com/photo-1531346878377-a5be20888e57?q=80&w=1170&auto=format&fit=crop",
+    "description": "Durable A5 hardcover notebook with 200 pages. High-quality ruled paper suitable for fountain pens, journaling, and daily study notes.",
     "details": [
-      "Premium quality materials",
-      "Durable and long-lasting",
-      "Comfortable fit for all-day wear",
-      "Easy to clean and maintain"
+      "Brand: PaperCraft",
+      "Material: Hardcover, 100gsm Ruled Paper",
+      "Size: A5, 200 pages",
+      "Great for school and personal study"
     ],
     "images": [
-      "https://images.unsplash.com/photo-1496202703211-aa28e9500c30?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
-      "https://images.unsplash.com/photo-1542291026-7eec264c27ff?q=80&w=1000&auto=format&fit=crop",
-      "https://images.unsplash.com/photo-1579338559194-a162d19bf842?q=80&w=1000&auto=format&fit=crop",
-      "https://images.unsplash.com/photo-1608231387042-66d1773070a5?q=80&w=1000&auto=format&fit=crop"
+      "https://images.unsplash.com/photo-1531346878377-a5be20888e57?q=80&w=1170&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1568205612837-017257d2310a?q=80&w=1000&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1531346878377-a5be20888e57?q=80&w=1000&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1583485088034-697b5bc36b30?q=80&w=1000&auto=format&fit=crop"
     ]
   }
 ]

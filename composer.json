@@ -1,8 +1,8 @@
 {
     "$schema": "https://getcomposer.org/schema.json",
-    "name": "laravel/laravel",
+    "name": "alhakeem/book-store",
     "type": "project",
-    "description": "The skeleton application for the Laravel framework.",
+    "description": "Alhakeem Book Store - an online bookstore and stationery e-commerce platform.",
     "keywords": ["laravel", "framework"],
     "license": "MIT",
     "require": {

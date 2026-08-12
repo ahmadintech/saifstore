@@ -39,7 +39,7 @@ class WebhookController extends Controller
 
             /*
              * NOTE: In a fully server-side checkout flow, you would lookup the order by reference here.
-             * Since SaifStore handles the order creation via the frontend /checkout/verify route,
+             * Since Alhakeem Book Store handles the order creation via the frontend /checkout/verify route,
              * this webhook acts as an additional verifier. If you plan to move cart creation 
              * to the server before payment in the future, you can update the Order/Transaction here.
              */

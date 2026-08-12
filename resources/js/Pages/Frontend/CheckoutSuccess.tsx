@@ -7,7 +7,7 @@ export default function CheckoutSuccess({ order }: { order: any }) {
   
   return (
     <>
-      <Head title="Order Successful - SaifStore" />
+      <Head title="Order Successful - Alhakeem Book Store" />
       
       <div className="min-h-[80vh] bg-gray-50 flex items-center justify-center py-12 px-4 sm:px-6 lg:px-8">
         <div className="max-w-xl w-full space-y-8 bg-white p-8 sm:p-10 rounded-3xl shadow-xl border border-gray-100 text-center relative overflow-hidden">

@@ -2,9 +2,9 @@ import { Search, Plus, Image as ImageIcon, CheckCircle, Clock } from "lucide-rea
 
 export default function BannersPage() {
   const banners = [
-    { id: 1, title: "Summer Sale Hero Banner", location: "Home - Top", dimensions: "1920x800", status: "Active" },
+    { id: 1, title: "New Releases Hero Banner", location: "Home - Top", dimensions: "1920x800", status: "Active" },
     { id: 2, title: "New Arrivals Sidebar", location: "Shop - Aside", dimensions: "300x600", status: "Active" },
-    { id: 3, title: "Sneakers Promo", location: "Category - Sneakers", dimensions: "1200x400", status: "Scheduled" },
+    { id: 3, title: "Stationery Promo", location: "Category - Stationery", dimensions: "1200x400", status: "Scheduled" },
   ];
 
   return (

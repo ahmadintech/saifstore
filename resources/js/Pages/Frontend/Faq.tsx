@@ -1,19 +1,30 @@
 import { useState } from "react";
 import { ChevronDown, ChevronUp } from "lucide-react";
 import { cn } from "@/lib/utils";
+import { usePage } from "@inertiajs/react";
 
-const faqs = [
+function parseJsonSetting<T>(value: any, fallback: T): T {
+  if (!value) return fallback;
+  try {
+    const parsed = JSON.parse(value);
+    return Array.isArray(fallback) && !Array.isArray(parsed) ? fallback : parsed;
+  } catch {
+    return fallback;
+  }
+}
+
+const defaultFaqs = [
   {
     question: "How long does shipping take?",
     answer: "Standard shipping typically takes 3-5 business days within the US. Express shipping options are available at checkout for 1-2 day delivery. International shipping takes 7-14 business days depending on the destination."
   },
   {
     question: "What is your return policy?",
-    answer: "We offer a 30-day return policy for unworn items in their original packaging. Simply initiate a return through your account dashboard or contact our support team. Refunds are processed within 3-5 days of receiving the returned item."
+    answer: "We offer a 30-day return policy for unused items in their original packaging. Simply initiate a return through your account dashboard or contact our support team. Refunds are processed within 3-5 days of receiving the returned item."
   },
   {
-    question: "Are your sneakers authentic?",
-    answer: "Yes! 100% authenticity is guaranteed. Every item goes through a rigorous multi-step verification process by our team of experts before it is shipped to you."
+    question: "Are your books original editions?",
+    answer: "Yes! 100% authenticity is guaranteed. Every book and stationery item goes through a rigorous quality check by our team before it is shipped to you."
   },
   {
     question: "Do you ship internationally?",
@@ -26,6 +37,8 @@ const faqs = [
 ];
 
 export default function FAQPage() {
+  const { globalSettings = {} } = usePage<any>().props;
+  const faqs = parseJsonSetting(globalSettings.faq_items, defaultFaqs as { question: string; answer: string }[]);
   const [openIndex, setOpenIndex] = useState<number | null>(0);
 
   return (
@@ -33,7 +46,7 @@ export default function FAQPage() {
       <div className="max-w-3xl mx-auto">
         <div className="text-center mb-12">
           <h1 className="text-4xl font-bold text-gray-900 mb-4">Frequently Asked Questions</h1>
-          <p className="text-gray-600 text-lg">Find answers to the most common questions about shopping with Saif Store.</p>
+          <p className="text-gray-600 text-lg">Find answers to the most common questions about shopping with Alhakeem Book Store.</p>
         </div>
 
         <div className="space-y-4">

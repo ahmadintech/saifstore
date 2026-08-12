@@ -58,7 +58,7 @@ export default function AddProductPage() {
                 <div className="space-y-6 animate-in fade-in duration-300">
                   <div>
                     <label className="block text-sm font-bold text-gray-900 dark:text-white mb-2">Product Name</label>
-                    <input type="text" placeholder="e.g. Premium Leather Sneakers" className="w-full bg-gray-50 dark:bg-[#0f1115] border border-gray-200 dark:border-gray-700 rounded-xl px-4 py-3 text-sm focus:ring-2 focus:ring-primary outline-none transition-all" />
+                    <input type="text" placeholder="e.g. Things Fall Apart" className="w-full bg-gray-50 dark:bg-[#0f1115] border border-gray-200 dark:border-gray-700 rounded-xl px-4 py-3 text-sm focus:ring-2 focus:ring-primary outline-none transition-all" />
                   </div>
                   
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
@@ -66,14 +66,14 @@ export default function AddProductPage() {
                       <label className="block text-sm font-bold text-gray-900 dark:text-white mb-2">Category</label>
                       <select className="w-full bg-gray-50 dark:bg-[#0f1115] border border-gray-200 dark:border-gray-700 rounded-xl px-4 py-3 text-sm focus:ring-2 focus:ring-primary outline-none transition-all appearance-none cursor-pointer">
                         <option>Select Category</option>
-                        <option>Footwear</option>
-                        <option>Apparel</option>
-                        <option>Accessories</option>
+                        <option>Fiction & Literature</option>
+                        <option>Islamic Books</option>
+                        <option>Stationery & School Supplies</option>
                       </select>
                     </div>
                     <div>
                       <label className="block text-sm font-bold text-gray-900 dark:text-white mb-2">Brand</label>
-                      <input type="text" placeholder="e.g. Nike, Adidas" className="w-full bg-gray-50 dark:bg-[#0f1115] border border-gray-200 dark:border-gray-700 rounded-xl px-4 py-3 text-sm focus:ring-2 focus:ring-primary outline-none transition-all" />
+                      <input type="text" placeholder="e.g. Penguin Books, Faber-Castell" className="w-full bg-gray-50 dark:bg-[#0f1115] border border-gray-200 dark:border-gray-700 rounded-xl px-4 py-3 text-sm focus:ring-2 focus:ring-primary outline-none transition-all" />
                     </div>
                   </div>
 

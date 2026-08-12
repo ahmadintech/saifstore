@@ -3,7 +3,7 @@
 
 Hi {{ $user->name }},
 
-We've received your order and payment successfully. Thank you for shopping with **SaifStore**! 
+We've received your order and payment successfully. Thank you for shopping with **Alhakeem Book Store**!
 
 <x-mail::panel>
 **Order ID:** {{ $order->id }}<br>
@@ -24,7 +24,7 @@ We've received your order and payment successfully. Thank you for shopping with 
 @if($isNewUser)
 ---
 
-### 🎁 Welcome to SaifStore!
+### 📚 Welcome to Alhakeem Book Store!
 Since this was your first time shopping with us, we've automatically created an account for you to easily track your orders and checkout faster next time.
 
 **Your Login Details:**

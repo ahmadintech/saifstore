@@ -17,7 +17,7 @@
 <body>
     <div class="container">
         <div class="header">
-            <div class="logo">SAIFSTORE</div>
+            <div class="logo">ALHAKEEM BOOK STORE</div>
         </div>
         
         <div class="content">
@@ -47,7 +47,7 @@
         </div>
         
         <div class="footer">
-            <p>&copy; {{ date('Y') }} SaifStore. All rights reserved.</p>
+            <p>&copy; {{ date('Y') }} Alhakeem Book Store. All rights reserved.</p>
         </div>
     </div>
 </body>

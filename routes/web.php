@@ -37,6 +37,7 @@ Route::get('/about', function () {
 Route::get('/contact', function () {
     return Inertia::render('Frontend/Contact');
 });
+Route::post('/contact', [\App\Http\Controllers\ContactController::class, 'store'])->name('contact.store');
 Route::get('/track-order', function () {
     return Inertia::render('Frontend/TrackOrder');
 })->name('track-order');
@@ -66,8 +67,21 @@ Route::get('/terms', function () {
 Route::get('/returns', function () {
     return Inertia::render('Frontend/Returns');
 });
+Route::get('/cookies', function () {
+    return Inertia::render('Frontend/Cookies');
+});
 Route::get('/faq', function () {
     return Inertia::render('Frontend/Faq');
+});
+
+// Admin Route Aliases
+Route::middleware(['auth', 'verified'])->group(function () {
+    Route::get('/admin', function () {
+        return redirect()->route('dashboard.overview');
+    });
+    Route::get('/admin/{path}', function ($path) {
+        return redirect('/dashboard/' . $path);
+    })->where('path', '.*');
 });
 Route::get('/product/{id}', function ($id) {
     $dbProduct = null;
@@ -118,6 +132,7 @@ Route::middleware(['auth', 'verified'])->prefix('dashboard')->group(function () 
         // Categories
         Route::get('/categories', [CategoryController::class, 'index'])->name('dashboard.categories');
         Route::post('/categories', [CategoryController::class, 'store']);
+        Route::post('/categories/{category}', [CategoryController::class, 'update']);
         Route::delete('/categories/{category}', [CategoryController::class, 'destroy']);
         
         // Products
@@ -158,12 +173,47 @@ Route::middleware(['auth', 'verified'])->prefix('dashboard')->group(function () 
         })->name('dashboard.settings');
         
         Route::post('/settings', function (\Illuminate\Http\Request $request) {
-            $data = $request->except(['_token']);
+            $allowedKeys = [
+                // Site & footer
+                'footer_about', 'footer_address', 'footer_phone', 'footer_email', 'footer_copyright', 'footer_powered_by',
+                // Social
+                'social_facebook', 'social_twitter', 'social_instagram', 'social_whatsapp', 'social_linkedin', 'social_youtube',
+                // Cookie banner
+                'cookie_banner_enabled', 'cookie_banner_title', 'cookie_banner_message',
+                // Legal
+                'privacy_policy_content', 'terms_service_content', 'return_policy_content', 'cookie_policy_content',
+                // Pages & content
+                'about_hero_title', 'about_hero_subtitle', 'about_who_we_are_1', 'about_who_we_are_2', 'about_values_json',
+                'contact_hero_title', 'contact_hero_subtitle',
+                'faq_items',
+                'home_featured_title', 'home_featured_subtitle', 'home_features_json',
+            ];
+
+            $validated = $request->validate(
+                array_fill_keys($allowedKeys, 'nullable|string|max:20000')
+            );
+
+            $data = collect($validated)->only($allowedKeys);
             foreach ($data as $key => $value) {
                 \App\Models\Setting::updateOrCreate(['key' => $key], ['value' => $value]);
             }
             return back()->with('success', 'Settings updated successfully.');
         })->name('dashboard.settings.update');
+
+        // Contact Messages
+        Route::get('/contact-messages', [\App\Http\Controllers\ContactController::class, 'index'])->name('dashboard.contact-messages');
+        Route::patch('/contact-messages/{contactMessage}/read', [\App\Http\Controllers\ContactController::class, 'markRead'])->name('dashboard.contact-messages.read');
+        Route::delete('/contact-messages/{contactMessage}', [\App\Http\Controllers\ContactController::class, 'destroy'])->name('dashboard.contact-messages.destroy');
+    });
+
+    // Super Admin only routes
+    Route::middleware(['role:Super Admin'])->group(function () {
+        Route::get('/roles', [\App\Http\Controllers\RoleController::class, 'index'])->name('dashboard.roles');
+        Route::post('/roles', [\App\Http\Controllers\RoleController::class, 'store']);
+        Route::post('/roles/{role}', [\App\Http\Controllers\RoleController::class, 'update']);
+        Route::delete('/roles/{role}', [\App\Http\Controllers\RoleController::class, 'destroy']);
+        Route::post('/permissions', [\App\Http\Controllers\PermissionController::class, 'store']);
+        Route::delete('/permissions/{permission}', [\App\Http\Controllers\PermissionController::class, 'destroy']);
     });
 });
 
